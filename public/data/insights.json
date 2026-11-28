@@ -9,7 +9,7 @@
   },
   "permissions": {
     "totalUsers": 184,
-    "notifications": 138
+    "notifications": 137
   },
   "softIndicators": {
     "totalUsers": 184,
@@ -17,11 +17,11 @@
     "profilePicture": 184
   },
   "userHabits": {
-    "groupCount": 53,
-    "avgGroupSize": 4.02,
-    "avgGroupsPerUser": 0.29,
-    "creatorCount": 37,
-    "avgGroupsPerCreator": 1.43,
+    "groupCount": 52,
+    "avgGroupSize": 4.04,
+    "avgGroupsPerUser": 0.28,
+    "creatorCount": 36,
+    "avgGroupsPerCreator": 1.44,
     "frequency": {
       "daily": 0,
       "weekly": 4,

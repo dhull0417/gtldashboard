@@ -3034,22 +3034,8 @@
       "phone": null,
       "signInMethod": "google",
       "joinedAt": "2026-11-26T12:36:36.354Z",
-      "groupsCreated": [
-        {
-          "id": "6abfe851bd1fc13996d6b2da",
-          "name": "Priority"
-        }
-      ],
-      "groupsMember": [
-        {
-          "id": "6abfe851bd1fc13996d6b2da",
-          "name": "Priority"
-        },
-        {
-          "id": "6b083a197697f2deb6862730",
-          "name": "Hi"
-        }
-      ]
+      "groupsCreated": [],
+      "groupsMember": []
     },
     {
       "id": "6b0839d01c2aa9aa8e52d97c",
@@ -4161,31 +4147,6 @@
       "lastMessageAt": "2026-10-09T14:32:00.478Z"
     },
     {
-      "id": "6abfe851bd1fc13996d6b2da",
-      "name": "Priority",
-      "createdAt": "2026-10-02T17:22:25.850Z",
-      "owner": {
-        "id": "6b0827d494eb7bd4692ab184",
-        "name": "Dallin H."
-      },
-      "moderators": [],
-      "members": [
-        {
-          "id": "6aff52680c8ccf3406c044d8",
-          "name": "(former member)"
-        },
-        {
-          "id": "6b0827d494eb7bd4692ab184",
-          "name": "Dallin H."
-        }
-      ],
-      "schedule": {
-        "startDate": null,
-        "routines": []
-      },
-      "lastMessageAt": "2026-11-27T14:25:59.884Z"
-    },
-    {
       "id": "6ac9336817be7a289c4f7b08",
       "name": "BYU vs Iowa State",
       "createdAt": "2026-10-09T18:33:12.289Z",
@@ -4950,10 +4911,6 @@
         {
           "id": "6b0839d01c2aa9aa8e52d97c",
           "name": "WGU T."
-        },
-        {
-          "id": "6b0827d494eb7bd4692ab184",
-          "name": "Dallin H."
         }
       ],
       "schedule": {

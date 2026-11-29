@@ -1,15 +1,15 @@
 {
   "asOf": "2026-11-29",
   "signInMethods": {
-    "google": 103,
+    "google": 104,
     "email": 36,
-    "apple": 30,
+    "apple": 29,
     "phone": 16,
     "unknown": 0
   },
   "permissions": {
     "totalUsers": 185,
-    "notifications": 138
+    "notifications": 137
   },
   "softIndicators": {
     "totalUsers": 185,
@@ -18,7 +18,7 @@
   },
   "userHabits": {
     "groupCount": 53,
-    "avgGroupSize": 4.02,
+    "avgGroupSize": 4.06,
     "avgGroupsPerUser": 0.29,
     "creatorCount": 36,
     "avgGroupsPerCreator": 1.47,

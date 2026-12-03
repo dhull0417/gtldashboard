@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "users": [
     {
       "id": "6a92e8882651776280ed14c7",
@@ -3102,6 +3102,31 @@
           "name": "They be jammin’"
         }
       ]
+    },
+    {
+      "id": "6b10ff3a11a52d60b6ccdd15",
+      "firstName": "Kimberly",
+      "lastInitial": "A",
+      "phone": null,
+      "signInMethod": "google",
+      "joinedAt": "2026-12-03T05:33:46.770Z",
+      "groupsCreated": [],
+      "groupsMember": [
+        {
+          "id": "6b050cfe609add0815ff3882",
+          "name": "Family History Play Group"
+        }
+      ]
+    },
+    {
+      "id": "6b1102d950e33052930b8db9",
+      "firstName": "LeeAnn",
+      "lastInitial": "P",
+      "phone": "+18018306444",
+      "signInMethod": "phone",
+      "joinedAt": "2026-12-03T05:49:13.991Z",
+      "groupsCreated": [],
+      "groupsMember": []
     }
   ],
   "groups": [
@@ -3151,7 +3176,7 @@
           }
         ]
       },
-      "lastMessageAt": "2026-12-02T15:51:19.709Z"
+      "lastMessageAt": "2026-12-03T01:21:59.486Z"
     },
     {
       "id": "6a930a5594072a881a89bb7f",
@@ -4930,6 +4955,10 @@
         {
           "id": "6b05b13bee9d27c6515575ac",
           "name": "Mayel A."
+        },
+        {
+          "id": "6b10ff3a11a52d60b6ccdd15",
+          "name": "Kimberly A."
         }
       ],
       "schedule": {

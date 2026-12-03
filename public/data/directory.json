@@ -3127,6 +3127,36 @@
       "joinedAt": "2026-12-03T05:49:13.991Z",
       "groupsCreated": [],
       "groupsMember": []
+    },
+    {
+      "id": "6b11c0ed2124549157fc5ac1",
+      "firstName": "Steve",
+      "lastInitial": "P",
+      "phone": "+18018358286",
+      "signInMethod": "phone",
+      "joinedAt": "2026-12-03T19:20:13.133Z",
+      "groupsCreated": [],
+      "groupsMember": [
+        {
+          "id": "6ae116f2712a67929bbc523b",
+          "name": "Ruth Payne Christmas Party"
+        }
+      ]
+    },
+    {
+      "id": "6b11c0ee2124549157fc5acf",
+      "firstName": "Karen",
+      "lastInitial": "P",
+      "phone": "+18015027540",
+      "signInMethod": "phone",
+      "joinedAt": "2026-12-03T19:20:14.159Z",
+      "groupsCreated": [],
+      "groupsMember": [
+        {
+          "id": "6ae116f2712a67929bbc523b",
+          "name": "Ruth Payne Christmas Party"
+        }
+      ]
     }
   ],
   "groups": [
@@ -4633,13 +4663,21 @@
         {
           "id": "6ab45210d196d37fb333e7b1",
           "name": "Mary-Ann P."
+        },
+        {
+          "id": "6b11c0ed2124549157fc5ac1",
+          "name": "Steve P."
+        },
+        {
+          "id": "6b11c0ee2124549157fc5acf",
+          "name": "Karen P."
         }
       ],
       "schedule": {
         "startDate": null,
         "routines": []
       },
-      "lastMessageAt": "2026-10-27T23:24:21.462Z"
+      "lastMessageAt": "2026-12-03T19:24:06.098Z"
     },
     {
       "id": "6aeb9c327a7647e8bfea907b",

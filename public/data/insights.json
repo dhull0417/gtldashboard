@@ -4,21 +4,21 @@
     "google": 105,
     "email": 36,
     "apple": 29,
-    "phone": 17,
+    "phone": 19,
     "unknown": 0
   },
   "permissions": {
-    "totalUsers": 187,
-    "notifications": 136
+    "totalUsers": 189,
+    "notifications": 138
   },
   "softIndicators": {
-    "totalUsers": 187,
-    "zipCode": 179,
-    "profilePicture": 187
+    "totalUsers": 189,
+    "zipCode": 181,
+    "profilePicture": 189
   },
   "userHabits": {
     "groupCount": 53,
-    "avgGroupSize": 4.08,
+    "avgGroupSize": 4.11,
     "avgGroupsPerUser": 0.28,
     "creatorCount": 36,
     "avgGroupsPerCreator": 1.47,

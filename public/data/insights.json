@@ -1,27 +1,27 @@
 {
   "asOf": "2026-12-04",
   "signInMethods": {
-    "google": 106,
+    "google": 105,
     "email": 36,
     "apple": 29,
     "phone": 20,
     "unknown": 0
   },
   "permissions": {
-    "totalUsers": 191,
-    "notifications": 139
+    "totalUsers": 190,
+    "notifications": 138
   },
   "softIndicators": {
-    "totalUsers": 191,
-    "zipCode": 183,
-    "profilePicture": 191
+    "totalUsers": 190,
+    "zipCode": 182,
+    "profilePicture": 190
   },
   "userHabits": {
-    "groupCount": 53,
-    "avgGroupSize": 4.15,
-    "avgGroupsPerUser": 0.28,
+    "groupCount": 52,
+    "avgGroupSize": 4.13,
+    "avgGroupsPerUser": 0.27,
     "creatorCount": 36,
-    "avgGroupsPerCreator": 1.47,
+    "avgGroupsPerCreator": 1.44,
     "frequency": {
       "daily": 0,
       "weekly": 4,

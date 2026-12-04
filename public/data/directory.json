@@ -28,10 +28,6 @@
         {
           "id": "6aeb9c327a7647e8bfea907b",
           "name": "Stake Sunday School Pres Mtg"
-        },
-        {
-          "id": "6af537eb92609aadd9636142",
-          "name": "Test"
         }
       ],
       "groupsMember": [
@@ -56,10 +52,6 @@
           "name": "Fishing with the Boyz"
         },
         {
-          "id": "6aa1dbe6d07c4d3bcf91a35c",
-          "name": "Carhartt Shirts and Shenanigans"
-        },
-        {
           "id": "6aa782be75152b0764e5e4ab",
           "name": "Payne Family Video Chat"
         },
@@ -82,10 +74,6 @@
         {
           "id": "6aeb9c327a7647e8bfea907b",
           "name": "Stake Sunday School Pres Mtg"
-        },
-        {
-          "id": "6af537eb92609aadd9636142",
-          "name": "Test"
         }
       ]
     },
@@ -291,10 +279,6 @@
         {
           "id": "6ade764e481ef00234768327",
           "name": "A League of Our Own"
-        },
-        {
-          "id": "6af537eb92609aadd9636142",
-          "name": "Test"
         },
         {
           "id": "6affae9b4812937f204deccf",
@@ -530,10 +514,6 @@
         {
           "id": "6ae116f2712a67929bbc523b",
           "name": "Ruth Payne Christmas Party"
-        },
-        {
-          "id": "6af537eb92609aadd9636142",
-          "name": "Test"
         }
       ]
     },
@@ -1493,10 +1473,6 @@
         {
           "id": "6a934f556dc7aa9cd637ce15",
           "name": "Sunday Food & Fun"
-        },
-        {
-          "id": "6af537eb92609aadd9636142",
-          "name": "Test"
         },
         {
           "id": "6afe1b2dc06d99a93978c063",
@@ -3049,16 +3025,6 @@
       ]
     },
     {
-      "id": "6b0827d494eb7bd4692ab184",
-      "firstName": "Dallin",
-      "lastInitial": "H",
-      "phone": null,
-      "signInMethod": "google",
-      "joinedAt": "2026-11-26T12:36:36.354Z",
-      "groupsCreated": [],
-      "groupsMember": []
-    },
-    {
       "id": "6b0839d01c2aa9aa8e52d97c",
       "firstName": "WGU",
       "lastInitial": "T",
@@ -3236,7 +3202,7 @@
           }
         ]
       },
-      "lastMessageAt": "2026-12-03T01:21:59.486Z"
+      "lastMessageAt": "2026-12-04T03:42:15.473Z"
     },
     {
       "id": "6a930a5594072a881a89bb7f",
@@ -3857,10 +3823,6 @@
         {
           "id": "6aa1ce8078fbb1970dd16878",
           "name": "Eric J."
-        },
-        {
-          "id": "6a92e8882651776280ed14c7",
-          "name": "Devin P."
         }
       ],
       "schedule": {
@@ -4766,44 +4728,6 @@
         "routines": []
       },
       "lastMessageAt": null
-    },
-    {
-      "id": "6af537eb92609aadd9636142",
-      "name": "Test",
-      "createdAt": "2026-11-12T03:52:11.187Z",
-      "owner": {
-        "id": "6a92e8882651776280ed14c7",
-        "name": "Devin P."
-      },
-      "moderators": [
-        {
-          "id": "6aab6a9ab0c680db7b092f08",
-          "name": "Dallin H."
-        }
-      ],
-      "members": [
-        {
-          "id": "6a92e8882651776280ed14c7",
-          "name": "Devin P."
-        },
-        {
-          "id": "6a95e12300c51fd66ba67abc",
-          "name": "William C."
-        },
-        {
-          "id": "6aab6a9ab0c680db7b092f08",
-          "name": "Dallin H."
-        },
-        {
-          "id": "6a9767ee022cab8cbc23efcb",
-          "name": "Krystal P."
-        }
-      ],
-      "schedule": {
-        "startDate": null,
-        "routines": []
-      },
-      "lastMessageAt": "2026-11-27T06:55:33.924Z"
     },
     {
       "id": "6afbd4595212ff6b81c4ee3b",

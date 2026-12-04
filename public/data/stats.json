@@ -453,7 +453,7 @@
     "date": "2026-11-12",
     "users": 1,
     "groups": 2,
-    "meetups": 102
+    "meetups": 101
   },
   {
     "date": "2026-11-13",
@@ -501,7 +501,7 @@
     "date": "2026-11-20",
     "users": 0,
     "groups": 2,
-    "meetups": 153
+    "meetups": 152
   },
   {
     "date": "2026-11-21",
@@ -577,8 +577,14 @@
   },
   {
     "date": "2026-12-03",
-    "users": 4,
+    "users": 6,
     "groups": 0,
     "meetups": 53
+  },
+  {
+    "date": "2026-12-04",
+    "users": 0,
+    "groups": 0,
+    "meetups": 0
   }
 ]

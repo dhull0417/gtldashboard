@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "users": [
     {
       "id": "6a92e8882651776280ed14c7",
@@ -3157,6 +3157,36 @@
           "name": "Ruth Payne Christmas Party"
         }
       ]
+    },
+    {
+      "id": "6b11de2a8308240f5e7a141a",
+      "firstName": "Olivia",
+      "lastInitial": "P",
+      "phone": null,
+      "signInMethod": "google",
+      "joinedAt": "2026-12-03T21:24:58.075Z",
+      "groupsCreated": [],
+      "groupsMember": [
+        {
+          "id": "6ae116f2712a67929bbc523b",
+          "name": "Ruth Payne Christmas Party"
+        }
+      ]
+    },
+    {
+      "id": "6b11ff5acf8116dcacdf8c3c",
+      "firstName": "Samantha",
+      "lastInitial": "R",
+      "phone": "+18016025409",
+      "signInMethod": "phone",
+      "joinedAt": "2026-12-03T23:46:34.370Z",
+      "groupsCreated": [],
+      "groupsMember": [
+        {
+          "id": "6ae116f2712a67929bbc523b",
+          "name": "Ruth Payne Christmas Party"
+        }
+      ]
     }
   ],
   "groups": [
@@ -4671,6 +4701,14 @@
         {
           "id": "6b11c0ee2124549157fc5acf",
           "name": "Karen P."
+        },
+        {
+          "id": "6b11de2a8308240f5e7a141a",
+          "name": "Olivia P."
+        },
+        {
+          "id": "6b11ff5acf8116dcacdf8c3c",
+          "name": "Samantha R."
         }
       ],
       "schedule": {

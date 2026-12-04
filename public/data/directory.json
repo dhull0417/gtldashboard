@@ -3153,6 +3153,16 @@
           "name": "Ruth Payne Christmas Party"
         }
       ]
+    },
+    {
+      "id": "6b12a3c7f45959188d5ea909",
+      "firstName": "Dallin",
+      "lastInitial": "H",
+      "phone": null,
+      "signInMethod": "google",
+      "joinedAt": "2026-12-04T11:28:07.783Z",
+      "groupsCreated": [],
+      "groupsMember": []
     }
   ],
   "groups": [
@@ -4578,7 +4588,7 @@
         "startDate": null,
         "routines": []
       },
-      "lastMessageAt": "2026-12-02T13:18:31.371Z"
+      "lastMessageAt": "2026-12-04T13:05:36.248Z"
     },
     {
       "id": "6adfe9b33e47bba75b16f16f",

@@ -393,7 +393,7 @@
     "date": "2026-11-02",
     "users": 3,
     "groups": 0,
-    "meetups": 244
+    "meetups": 243
   },
   {
     "date": "2026-11-03",
@@ -483,7 +483,7 @@
     "date": "2026-11-17",
     "users": 1,
     "groups": 1,
-    "meetups": 102
+    "meetups": 101
   },
   {
     "date": "2026-11-18",
@@ -583,7 +583,7 @@
   },
   {
     "date": "2026-12-04",
-    "users": 0,
+    "users": 1,
     "groups": 0,
     "meetups": 0
   }

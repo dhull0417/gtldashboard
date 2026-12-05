@@ -1,20 +1,20 @@
 {
   "asOf": "2026-12-05",
   "signInMethods": {
-    "google": 106,
+    "google": 107,
     "email": 36,
-    "apple": 29,
+    "apple": 30,
     "phone": 20,
     "unknown": 0
   },
   "permissions": {
-    "totalUsers": 191,
+    "totalUsers": 193,
     "notifications": 138
   },
   "softIndicators": {
-    "totalUsers": 191,
-    "zipCode": 183,
-    "profilePicture": 191
+    "totalUsers": 193,
+    "zipCode": 185,
+    "profilePicture": 193
   },
   "userHabits": {
     "groupCount": 52,

@@ -3163,6 +3163,26 @@
       "joinedAt": "2026-12-04T11:28:07.783Z",
       "groupsCreated": [],
       "groupsMember": []
+    },
+    {
+      "id": "6b137d5d779c32afaaad1f4e",
+      "firstName": "Mihir",
+      "lastInitial": "M",
+      "phone": null,
+      "signInMethod": "google",
+      "joinedAt": "2026-12-05T02:56:29.691Z",
+      "groupsCreated": [],
+      "groupsMember": []
+    },
+    {
+      "id": "6b1391ae6a8f02f4deae58cc",
+      "firstName": "Tiffany",
+      "lastInitial": "M",
+      "phone": null,
+      "signInMethod": "apple",
+      "joinedAt": "2026-12-05T04:23:10.912Z",
+      "groupsCreated": [],
+      "groupsMember": []
     }
   ],
   "groups": [

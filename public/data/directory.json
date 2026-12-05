@@ -3183,6 +3183,66 @@
       "joinedAt": "2026-12-05T04:23:10.912Z",
       "groupsCreated": [],
       "groupsMember": []
+    },
+    {
+      "id": "6b144dda13760458047198d0",
+      "firstName": "Carter",
+      "lastInitial": "F",
+      "phone": null,
+      "signInMethod": "apple",
+      "joinedAt": "2026-12-05T17:46:02.054Z",
+      "groupsCreated": [
+        {
+          "id": "6b144f1c1376045804719b62",
+          "name": "Date Night"
+        }
+      ],
+      "groupsMember": [
+        {
+          "id": "6b144f1c1376045804719b62",
+          "name": "Date Night"
+        }
+      ]
+    },
+    {
+      "id": "6b1456a1bd9567451c659b5f",
+      "firstName": "Doreen",
+      "lastInitial": "F",
+      "phone": null,
+      "signInMethod": "email",
+      "joinedAt": "2026-12-05T18:23:29.024Z",
+      "groupsCreated": [],
+      "groupsMember": []
+    },
+    {
+      "id": "6b145710bd9567451c659d3d",
+      "firstName": "Rick",
+      "lastInitial": "B",
+      "phone": null,
+      "signInMethod": "apple",
+      "joinedAt": "2026-12-05T18:25:20.969Z",
+      "groupsCreated": [],
+      "groupsMember": []
+    },
+    {
+      "id": "6b145e24bbd135ced12d0e70",
+      "firstName": "",
+      "lastInitial": null,
+      "phone": null,
+      "signInMethod": "email",
+      "joinedAt": "2026-12-05T18:55:32.309Z",
+      "groupsCreated": [],
+      "groupsMember": []
+    },
+    {
+      "id": "6b1462ff57e8e97a93a87701",
+      "firstName": "stefany",
+      "lastInitial": "B",
+      "phone": null,
+      "signInMethod": "google",
+      "joinedAt": "2026-12-05T19:16:15.545Z",
+      "groupsCreated": [],
+      "groupsMember": []
     }
   ],
   "groups": [
@@ -5064,6 +5124,27 @@
         {
           "id": "6a92fcd5b00a89418a963faa",
           "name": "Kim H."
+        }
+      ],
+      "schedule": {
+        "startDate": null,
+        "routines": []
+      },
+      "lastMessageAt": null
+    },
+    {
+      "id": "6b144f1c1376045804719b62",
+      "name": "Date Night",
+      "createdAt": "2026-12-05T17:51:24.497Z",
+      "owner": {
+        "id": "6b144dda13760458047198d0",
+        "name": "Carter F."
+      },
+      "moderators": [],
+      "members": [
+        {
+          "id": "6b144dda13760458047198d0",
+          "name": "Carter F."
         }
       ],
       "schedule": {

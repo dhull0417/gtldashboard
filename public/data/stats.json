@@ -201,7 +201,7 @@
     "date": "2026-10-01",
     "users": 0,
     "groups": 0,
-    "meetups": 90
+    "meetups": 89
   },
   {
     "date": "2026-10-02",
@@ -507,7 +507,7 @@
     "date": "2026-11-21",
     "users": 2,
     "groups": 3,
-    "meetups": 206
+    "meetups": 205
   },
   {
     "date": "2026-11-22",
@@ -584,6 +584,12 @@
   {
     "date": "2026-12-04",
     "users": 1,
+    "groups": 0,
+    "meetups": 0
+  },
+  {
+    "date": "2026-12-05",
+    "users": 0,
     "groups": 0,
     "meetups": 0
   }
